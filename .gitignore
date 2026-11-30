@@ -1,0 +1,22 @@
+bin/
+data/
+.DS_Store
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+token*.txt
+
+# Runtime / test output
+*.log
+*.db
+*.db-*
+*.test
+*.out
+
+# Editors
+.idea/
+.vscode/
